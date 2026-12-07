@@ -25,18 +25,18 @@
     "next-intl": "~4.13.7",
     "react": "~19.2.9",
     "react-dom": "~19.2.9",
-    "sharp": "~0.35.5"
+    "sharp": "~0.35.6"
   },
   "devDependencies": {
     "@playwright/test": "~1.62.1",
     "@storybook/addon-a11y": "~10.5.10",
     "@storybook/addon-vitest": "~10.5.10",
     "@storybook/nextjs-vite": "~10.5.10",
-    "@tailwindcss/postcss": "~4.3.3",
+    "@tailwindcss/postcss": "~4.3.5",
     "@testing-library/dom": "~10.4.2",
     "@testing-library/jest-dom": "~7.0.1",
     "@testing-library/react": "~16.3.3",
-    "@testing-library/user-event": "~14.6.8",
+    "@testing-library/user-event": "~14.6.14",
     "@types/node": "~24.13.6",
     "@types/react": "~19.2.18",
     "@types/react-dom": "~19.2.7",
